@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>大学数学計算機</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<h1>📘 大学数学計算機</h1>
+
+<form method="POST">
+
+    <label>演算</label><br>
+
+    <select name="operation">
+
+        <option value="diff">微分</option>
+        <option value="integrate">積分</option>
+        <option value="factor">因数分解</option>
+        <option value="expand">展開</option>
+
+    </select>
+
+    <br><br>
+
+    <label>式</label><br>
+
+    <input type="text" name="expression">
+
+    <br><br>
+
+    <label>変数</label><br>
+
+    <input type="text" name="variable" value="x">
+
+    <br><br>
+
+    <button type="submit">計算する</button>
+
+</form>
+
+</body>
+
+</html>
